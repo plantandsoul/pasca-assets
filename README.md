@@ -25,14 +25,14 @@ We examined the PDFs supplied by the graphic designer and extracted the followin
 
 ![](misc/color-index.png)
 
-| Region             | Color hex | Swatch                                                                    |
-| ------------------ | --------- | ------------------------------------------------------------------------- |
-| Background         | `#f3e4c8` | <div style="width: 100px; height: 20px; background-color: #f3e4c8"></div> |
-| Sun                | `#f8a210` | <div style="width: 100px; height: 20px; background-color: #f8a210"></div> |
-| Petal light        | `#f368aa` | <div style="width: 100px; height: 20px; background-color: #f368aa"></div> |
-| Petal dark         | `#7e2289` | <div style="width: 100px; height: 20px; background-color: #7e2289"></div> |
-| Petal stripe light | `#940e80` | <div style="width: 100px; height: 20px; background-color: #940e80"></div> |
-| Petal stripe dark  | `#741a83` | <div style="width: 100px; height: 20px; background-color: #741a83"></div> |
-| Field light        | `#52ae26` | <div style="width: 100px; height: 20px; background-color: #52ae26"></div> |
-| Field dark         | `#154945` | <div style="width: 100px; height: 20px; background-color: #154945"></div> |
-| Lettering          | `#333333` | <div style="width: 100px; height: 20px; background-color: #333333"></div> |
+| Region             | Color hex | Swatch                                                                    | Encycolorpedia                            |
+| ------------------ | --------- | ------------------------------------------------------------------------- | ----------------------------------------- |
+| Background         | `#f3e4c8` | <div style="width: 100px; height: 20px; background-color: #f3e4c8"></div> | [here](https://encycolorpedia.com/f3e4c8) |
+| Sun                | `#f8a210` | <div style="width: 100px; height: 20px; background-color: #f8a210"></div> | [here](https://encycolorpedia.com/f8a210) |
+| Petal light        | `#f368aa` | <div style="width: 100px; height: 20px; background-color: #f368aa"></div> | [here](https://encycolorpedia.com/f368aa) |
+| Petal dark         | `#7e2289` | <div style="width: 100px; height: 20px; background-color: #7e2289"></div> | [here](https://encycolorpedia.com/7e2289) |
+| Petal stripe light | `#940e80` | <div style="width: 100px; height: 20px; background-color: #940e80"></div> | [here](https://encycolorpedia.com/940e80) |
+| Petal stripe dark  | `#741a83` | <div style="width: 100px; height: 20px; background-color: #741a83"></div> | [here](https://encycolorpedia.com/741a83) |
+| Field light        | `#52ae26` | <div style="width: 100px; height: 20px; background-color: #52ae26"></div> | [here](https://encycolorpedia.com/52ae26) |
+| Field dark         | `#154945` | <div style="width: 100px; height: 20px; background-color: #154945"></div> | [here](https://encycolorpedia.com/154945) |
+| Lettering          | `#333333` | <div style="width: 100px; height: 20px; background-color: #333333"></div> | [here](https://encycolorpedia.com/333333) |
