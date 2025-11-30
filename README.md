@@ -36,3 +36,7 @@ We examined the PDFs supplied by the graphic designer and extracted the followin
 | Field light        | `#52ae26` | <div style="width: 100px; height: 20px; background-color: #52ae26"></div> | [here](https://encycolorpedia.com/52ae26) |
 | Field dark         | `#154945` | <div style="width: 100px; height: 20px; background-color: #154945"></div> | [here](https://encycolorpedia.com/154945) |
 | Lettering          | `#333333` | <div style="width: 100px; height: 20px; background-color: #333333"></div> | [here](https://encycolorpedia.com/333333) |
+
+
+<svg style="background-color: #ff0000; width: 40px; height: 30px;">
+</svg>
